@@ -6,4 +6,15 @@ public class Person {
         this.name = name;
         this.age = age;
     }
+
+    @Override
+    public String toString() {
+        StringBuilder sb = new StringBuilder();
+
+        sb.append("Person:\n");
+        sb.append("  Name:  " + this.name + "\n");
+        sb.append("  Age:  " + this.age);
+
+        return sb.toString();
+    }
 }
